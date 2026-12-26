@@ -1,6 +1,6 @@
 # BINARY
 
-Des petits logiciels visuels pour artistes musicaux. Tu mets ta vidéo ou ta pochette, tu choisis un style, tu exportes en MP4. Windows 10 ou 11, sans connexion, rien à installer.
+Des petits logiciels visuels pour artistes musicaux. Tu mets ta vidéo ou ta pochette, tu choisis un style, tu exportes en MP4. Sans connexion, rien à installer. Les logiciels sont pour Windows 10 ou 11 ; les plugins, pour Windows et pour Mac.
 
 ## Télécharger
 
@@ -15,13 +15,17 @@ Au premier lancement, Windows peut afficher « Windows a protégé votre ordinat
 
 ## En plugin
 
-| Plugin | |
-|---|---|
-| **Binary FX** | [Télécharger](https://github.com/LeBoonDuBoon/binary-logiciels/raw/main/BinaryFX_Plugin.zip) (27 Mo) |
-| **Binary Scan** | [Télécharger](https://github.com/LeBoonDuBoon/binary-logiciels/raw/main/BinaryScan_Plugin.zip) (3 Mo) |
+| Plugin | Windows | Mac |
+|---|---|---|
+| **Binary FX** | [Télécharger](https://github.com/LeBoonDuBoon/binary-logiciels/raw/main/BinaryFX_Plugin.zip) (27 Mo) | [Télécharger](https://github.com/LeBoonDuBoon/binary-logiciels/raw/main/BinaryFX_Plugin_Mac.zip) (30 Mo) |
+| **Binary Scan** | [Télécharger](https://github.com/LeBoonDuBoon/binary-logiciels/raw/main/BinaryScan_Plugin.zip) (3 Mo) | [Télécharger](https://github.com/LeBoonDuBoon/binary-logiciels/raw/main/BinaryScan_Plugin_Mac.zip) (6 Mo) |
 
-Prévu pour Premiere Pro, After Effects, DaVinci Resolve, Vegas, FL Studio et Ableton. Dézippe, ferme tes logiciels, puis lance `Installer.cmd`. Pour enlever le plugin : `Désinstaller.cmd`.
+Prévu pour Premiere Pro, After Effects, DaVinci Resolve, Vegas (Windows), FL Studio et Ableton.
 
-Les plugins sont tout neufs et n'ont pas encore été essayés dans les vrais logiciels : si ça bloque quelque part, dis-le.
+**Windows** : dézippe, ferme tes logiciels, puis lance `Installer.cmd`. Pour enlever le plugin : `Désinstaller.cmd`.
+
+**Mac** (macOS 11 ou plus récent, Apple ou Intel) : dézippe, ferme tes logiciels, puis lance `Installer.command`. Le Mac refuse la première fois, parce que le plugin n'a pas de signature payante d'Apple. Clique sur « Terminé », ouvre Réglages Système > Confidentialité et sécurité, descends en bas et clique sur « Ouvrir quand même ». Si ça bloque encore : ouvre le Terminal, tape `bash` puis un espace, glisse `Installer.command` dedans et appuie sur Entrée.
+
+Les plugins sont tout neufs et n'ont pas encore été essayés dans les vrais logiciels, surtout sur Mac : si ça bloque quelque part, dis-le.
 
 Binary FX se sert de Depth Anything V2 Small et de MediaPipe (Google), sous licence Apache 2.0.
