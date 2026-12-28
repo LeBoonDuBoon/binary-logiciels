@@ -1,22 +1,34 @@
-# BINARY FX
+# BINARY
 
-48 effets pour tes clips. Tu mets ta vidéo, tu choisis un effet, tu exportes en MP4. Sans connexion, rien à installer.
+Deux logiciels pour les visuels de tes sons. Sans connexion, rien à installer.
+
+| | Windows 10 ou 11 | Mac |
+|---|---|---|
+| **Binary FX**, des effets sur tes clips | [Télécharger](https://github.com/LeBoonDuBoon/binary-logiciels/raw/main/BinaryFX.exe) (27 Mo) | |
+| **Binary FX, le plugin** | [Télécharger](https://github.com/LeBoonDuBoon/binary-logiciels/raw/main/BinaryFX_Plugin.zip) (28 Mo) | [Télécharger](https://github.com/LeBoonDuBoon/binary-logiciels/raw/main/BinaryFX_Plugin_Mac.zip) (30 Mo) |
+| **Binary Text**, tes paroles en rythme | [Télécharger](https://github.com/LeBoonDuBoon/binary-logiciels/raw/main/BinaryText.exe) (75 Mo) | |
+
+Au premier lancement, Windows peut afficher « Windows a protégé votre ordinateur », parce que les logiciels ne sont pas signés. Clique sur « Informations complémentaires », puis « Exécuter quand même ».
+
+## Binary Text
+
+Tu mets ton son, tu colles tes paroles, elles s'écrivent en rythme. Tu exportes en MP4 pour TikTok, Instagram ou YouTube.
+
+- **Calage tout seul** : le logiciel écoute le morceau et place chaque mot, en quelques secondes. Les lignes dont il doute sont en orange, à vérifier.
+- **Calage à la main** : la barre d'espace, au début de chaque ligne ou de chaque mot
+- **4 styles** : Page, Mot, Ligne, Mur, avec 11 couleurs et les tiennes
+- Il lit aussi les paroles en .txt, .lrc et .srt
+
+## Binary FX
+
+48 effets pour tes clips. Tu mets ta vidéo, tu choisis un effet, tu exportes en MP4.
 
 - **Tracker** : 19 styles de cadres, de liens et de textes qui suivent l'image, tous réglables
 - **Points** : ta vidéo en points et en lignes, en relief, dans le noir
 - **Personne** : heat map, silhouette, clones, négatif
 - **Image et temps** : vision nocturne, datamosh, ASCII, échos, pose longue
 
-## Télécharger
-
-| | Windows 10 ou 11 | Mac |
-|---|---|---|
-| **Le logiciel** | [Télécharger](https://github.com/LeBoonDuBoon/binary-logiciels/raw/main/BinaryFX.exe) (27 Mo) | |
-| **Le plugin** | [Télécharger](https://github.com/LeBoonDuBoon/binary-logiciels/raw/main/BinaryFX_Plugin.zip) (28 Mo) | [Télécharger](https://github.com/LeBoonDuBoon/binary-logiciels/raw/main/BinaryFX_Plugin_Mac.zip) (30 Mo) |
-
-Au premier lancement, Windows peut afficher « Windows a protégé votre ordinateur », parce que le logiciel n'est pas signé. Clique sur « Informations complémentaires », puis « Exécuter quand même ».
-
-## Le plugin
+## Le plugin Binary FX
 
 Prévu pour Premiere Pro, After Effects, DaVinci Resolve, Vegas (Windows), FL Studio et Ableton.
 
@@ -31,3 +43,5 @@ Sur Mac, c'est encore l'ancienne version, sans le tracker : la nouvelle arrive e
 Le plugin est tout neuf et n'a pas encore été essayé dans les vrais logiciels, surtout sur Mac : si ça bloque quelque part, dis-le.
 
 Binary FX se sert de Depth Anything V2 Small et de MediaPipe (Google), sous licence Apache 2.0. Le suivi des personnes a été réglé avec les annotations de COCO 2017 (cocodataset.org, CC BY 4.0).
+
+Binary Text se sert de Whisper (OpenAI), sous licence MIT : voir `Licences_BinaryText.txt`.
