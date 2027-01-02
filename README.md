@@ -4,7 +4,7 @@ Deux logiciels pour les visuels de tes sons. Sans connexion, rien à installer.
 
 | | Windows 10 ou 11 | Mac |
 |---|---|---|
-| **Binary FX, le plugin** pour Premiere Pro, After Effects, DaVinci… | [Télécharger](https://github.com/LeBoonDuBoon/binary-logiciels/raw/main/BinaryFX_Plugin.zip) (28 Mo) | [Télécharger](https://github.com/LeBoonDuBoon/binary-logiciels/raw/main/BinaryFX_Plugin_Mac.zip) (30 Mo) |
+| **Binary FX, le plugin** pour Premiere Pro, After Effects, DaVinci… | [Télécharger](https://github.com/LeBoonDuBoon/binary-logiciels/raw/main/BinaryFX_Plugin.zip) (28 Mo) | [Télécharger](https://github.com/LeBoonDuBoon/binary-logiciels/raw/main/BinaryFX_Plugin_Mac.zip) (32 Mo) |
 | **Binary FX, le logiciel**, sans rien d'autre à avoir | [Télécharger](https://github.com/LeBoonDuBoon/binary-logiciels/raw/main/BinaryFX.exe) (27 Mo) | |
 | **Binary Text**, tes paroles en rythme | [Télécharger](https://github.com/LeBoonDuBoon/binary-logiciels/raw/main/BinaryText.exe) (75 Mo) | |
 
@@ -25,8 +25,6 @@ Au premier lancement, Windows peut afficher « Windows a protégé votre ordinat
 Prévu pour Premiere Pro, After Effects, DaVinci Resolve, Vegas (Windows), FL Studio et Ableton.
 
 Dans Premiere Pro : pose Binary FX sur ton clip, puis choisis l'effet dans ses options. L'image change tout de suite, et seuls les réglages de cet effet s'affichent. « Réglages affichés » sur « Tout » montre les autres. Paperboard ne garde que la personne : pose-le sur ton clip, et mets le fond que tu veux sur la piste du dessous. Si la lecture saccade avec un effet de personne, mets « Détection » sur « Rapide », puis reviens sur « Précise » pour le rendu. « Choisir l'effet… » ouvre une fenêtre avec tous les effets joués sur ton plan.
-
-Sur Mac, c'est encore l'ancienne version, sans le tracker : la nouvelle arrive en janvier.
 
 **Windows** : dézippe, ferme tes logiciels, puis lance `Installer.cmd`. Pour enlever le plugin : `Désinstaller.cmd`.
 
