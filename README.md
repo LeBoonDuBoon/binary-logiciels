@@ -30,15 +30,15 @@ Dans Premiere Pro : pose Binary FX sur ton clip, puis choisis l'effet dans ses o
 
 **Mac** (macOS 11 ou plus récent, Apple ou Intel) : dézippe, ferme tes logiciels, puis lance `Installer.command`. Le Mac refuse la première fois, parce que le plugin n'a pas de signature payante d'Apple. Clique sur « Terminé », ouvre Réglages Système > Confidentialité et sécurité, descends en bas et clique sur « Ouvrir quand même ». Si ça bloque encore : ouvre le Terminal, tape `bash` puis un espace, glisse `Installer.command` dedans et appuie sur Entrée.
 
-Le plugin est tout neuf et n'a pas encore été essayé dans les vrais logiciels, surtout sur Mac : si ça bloque quelque part, dis-le.
+Le plugin est tout neuf et n'a pas encore été essayé dans les vrais logiciels, surtout sur Mac : si ça bloque quelque part, dis-le. La version Mac a une mise à jour de retard : ses contours de personnes sont un peu moins fins.
 
 ## Binary Text
 
 Tu mets ton son, tu colles tes paroles, elles s'écrivent en rythme. Tu exportes en MP4 pour TikTok, Instagram ou YouTube.
 
 - **Calage tout seul** : le logiciel écoute le morceau et place chaque mot, en quelques secondes. Les lignes dont il doute sont en orange, à vérifier.
-- **Calage à la main** : la barre d'espace, au début de chaque ligne ou de chaque mot
-- **4 styles** : Page, Mot, Ligne, Mur, avec 11 couleurs et les tiennes
+- **Calage à la main** : « Cale sur le son », puis la barre d'espace au début de chaque ligne ou de chaque mot. Les blocs se déplacent ensuite à la souris.
+- **14 styles** : 4 façon Brat (Page, Mot, Ligne, Mur) et 10 matières, dont chrome, 3D, verre, gonflé, thermique et encre
 - Il lit aussi les paroles en .txt, .lrc et .srt
 
 Binary FX se sert de Depth Anything V2 Small et de MediaPipe (Google), sous licence Apache 2.0. Le suivi des personnes a été réglé avec les annotations de COCO 2017 (cocodataset.org, CC BY 4.0).
