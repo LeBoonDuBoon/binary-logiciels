@@ -12,19 +12,19 @@ Au premier lancement, Windows peut afficher « Windows a protégé votre ordinat
 
 ## Binary FX
 
-56 effets pour tes clips. Tu mets ta vidéo, tu choisis un effet, tu exportes en MP4.
+57 effets pour tes clips. Tu mets ta vidéo, tu choisis un effet, tu exportes en MP4.
 
 - **Tracker** : 19 styles de cadres, de liens et de textes qui suivent l'image, tous réglables
 - **Profondeur** : texte derrière toi, scanner 3D, brume, rayon de lumière, hologramme en lignes
 - **Points** : ta vidéo en points et en lignes, en relief, dans le noir
-- **Personne** : heat map, silhouette, clones, négatif
+- **Personne** : paperboard (toi en figurine de carton, avec le fond que tu veux), heat map, silhouette, clones, négatif
 - **Image et temps** : vision nocturne, datamosh, ASCII, échos, pose longue
 
 ## Le plugin Binary FX
 
 Prévu pour Premiere Pro, After Effects, DaVinci Resolve, Vegas (Windows), FL Studio et Ableton.
 
-Dans Premiere Pro : pose Binary FX sur ton clip, puis choisis l'effet dans ses options. L'image change tout de suite, et seuls les réglages de cet effet s'affichent. « Réglages affichés » sur « Tout » montre les autres. « Choisir l'effet… » ouvre une fenêtre avec tous les effets joués sur ton plan.
+Dans Premiere Pro : pose Binary FX sur ton clip, puis choisis l'effet dans ses options. L'image change tout de suite, et seuls les réglages de cet effet s'affichent. « Réglages affichés » sur « Tout » montre les autres. Si la lecture saccade avec un effet de personne, mets « Détection » sur « Rapide », puis reviens sur « Précise » pour le rendu. « Choisir l'effet… » ouvre une fenêtre avec tous les effets joués sur ton plan.
 
 Sur Mac, c'est encore l'ancienne version, sans le tracker : la nouvelle arrive en janvier.
 
